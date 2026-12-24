@@ -2,6 +2,9 @@
 
 A responsive weather dashboard built with vanilla HTML, CSS, and JavaScript using the [Open-Meteo](https://open-meteo.com/) Geocoding and Forecast APIs.
 
+- **Live App:** https://mahesha867.github.io/live-weather-dashboard/
+- **Repository:** https://github.com/mahesha867/live-weather-dashboard
+
 ## Features
 
 - **City Search**: Looks up cities via the Open-Meteo Geocoding API with URL-encoded queries.
